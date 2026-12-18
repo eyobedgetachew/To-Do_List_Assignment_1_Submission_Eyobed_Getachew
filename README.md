@@ -31,12 +31,4 @@ Tests:
 flutter test
 ```
 
-## Submission
 
-1. Push this project's source to a **public** GitHub repository.
-2. Make sure the `build/` folder is **not** included (see `.gitignore`).
-3. Email the repository link with subject:
-
-   `To-Do List Assignment 1 Submission + Your Full Name`
-
-Deadline: Friday, December 18.
